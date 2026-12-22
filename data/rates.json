@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T23:53:13.483Z",
+ "updatedAt": "2026-12-22T20:17:46.161Z",
  "source": "בנק ישראל · שער יציג",
  "targetRate": 3.02,
  "approachMargin": 0.05,
@@ -7,16 +7,16 @@
  "thresholdPercent": 3,
  "windowDays": 30,
  "latest": {
+  "date": "2026-12-22",
+  "rate": 3.333
+ },
+ "previous": {
   "date": "2026-12-21",
   "rate": 3.327
  },
- "previous": {
-  "date": "2026-12-18",
-  "rate": 3.321
- },
- "average": 3.3137,
- "diffPercent": 0.3998,
- "averageTargetRate": 3.2143,
+ "average": 3.3144,
+ "diffPercent": 0.5618,
+ "averageTargetRate": 3.2149,
  "belowAverage": false,
  "priceLevel": 0,
  "alertedLevel": 0,
@@ -730,6 +730,10 @@
   [
    "2026-12-21",
    3.327
+  ],
+  [
+   "2026-12-22",
+   3.333
   ]
  ]
 }
